@@ -4,3 +4,6 @@ a[href="https://www.youtube.com/"] {
 a[href="https://validator.w3.org/"] {
     color: aquamarine;
 }
+ul + p {
+    font-size: 24px;
+}
